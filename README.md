@@ -14,7 +14,7 @@
 <div align="center">
 <img src="https://files.catbox.moe/uw5y3p.gif" width="150">
 <img src="https://files.catbox.moe/n8u22f.gif" width="150">
-<img src="https://files.catbox.moe/50ewrt.gif" width="150">
+<img src="https://files.catbox.moe/du29lx.gif" width="150">
 <img src="https://files.catbox.moe/6hsxxw.gif" width="150">
 <img src="https://files.catbox.moe/c2rq6h.gif" width="150">
 
@@ -39,7 +39,7 @@
 
 </a>
 <div align="center">
-<img src="https://files.catbox.moe/6rp47u.png" width="15%" />
+<img src="https://files.catbox.moe/kf1hrg.png" width="15%" />
 <img src="https://files.catbox.moe/jci20j.png" width="100%" />
 
 </div>
