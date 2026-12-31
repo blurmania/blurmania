@@ -2,7 +2,7 @@
 
 <img src="https://files.catbox.moe/jci20j.png" width="100%" />
 <img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=DC5E8F&center=true&vCenter=true&width=650&lines=britpop+ultimate+battle+against+james+buchanan+barnes+meow%21" />
-<img src="https://files.catbox.moe/ajes3g.png" width="100%" /> 
+<img src="https://files.catbox.moe/695e5b.png" width="100%" /> 
 
 <details>
 <summary>
