@@ -6,7 +6,7 @@
 
 <details>
 <summary>
-  <b><span style="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=DBF0FF&center=false&vCenter=true&width=250&lines=My+faves+meow+%E2%99%A1" alt="My faves meow"</span></b>
+  <b><span style="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=30&pause=1000&color=DBF0FF&center=false&vCenter=true&width=250&lines=My+faves+meow+%E2%99%A1" alt="My faves meow"</span></b>
 </summary>
 <div align="center">
 <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=500&color=DBF0FF&center=true&vCenter=true&width=300&lines=My+faves+meow+%E2%99%A1" alt="My faves meow
