@@ -14,7 +14,7 @@
 <div align="center">
 <img src="https://files.catbox.moe/uw5y3p.gif" width="150">
 <img src="https://files.catbox.moe/n8u22f.gif" width="150">
-<img src="https://files.catbox.moe/du29lx.gif" width="150">
+<img src="https://files.catbox.moe/pz8gm5.gif" width="150">
 <img src="https://files.catbox.moe/6hsxxw.gif" width="150">
 <img src="https://files.catbox.moe/c2rq6h.gif" width="150">
 
@@ -22,10 +22,10 @@
 <div align="center">
 </details><a 
             href="https://pronouns.cc/@blurmania">
-<img src="https://img.shields.io/badge/P R O N O U N S-B9A4D8?style=for-the-badge&labelColor=DC5E8F&logoColor=DBF0FF" />
+<img src="https://img.shields.io/badge/P R O N O U N S-B9A4D8?style=for-the-badge&labelColor=DC5E8F&logoColor=DC5E8F" />
 </a>
 <a href="https://bullsdevil.straw.page">
-  <img src="https://img.shields.io/badge/S T R A W P A G E-E0D2F2?style=for-the-badge&labelColor=46A5A2&logoColor=100c0e" />
+  <img src="https://img.shields.io/badge/S T R A W P A G E-E0D2F2?style=for-the-badge&labelColor=46A5A2&logoColor=46A5A2" />
 <br><br>
 <div align="center">
 <br><br><br>
@@ -39,7 +39,7 @@
 
 </a>
 <div align="center">
-<img src="https://files.catbox.moe/kf1hrg.png" width="15%" />
+<img src="https://files.catbox.moe/8sy3h4.png" width="30%" />
 <img src="https://files.catbox.moe/jci20j.png" width="100%" />
 
 </div>
