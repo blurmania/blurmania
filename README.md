@@ -1,16 +1,45 @@
-## Hi there 👋
+<div align="center">
 
-<!--
-**blurmania/blurmania** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<img src="https://files.catbox.moe/jci20j.png" width="100%" />
+<img src="https://readme-typing-svg.demolab.com?font=Georgia&size=20&duration=3000&pause=1000&color=DC5E8F&center=true&vCenter=true&width=650&lines=britpop+ultimate+battle+against+james+buchanan+barnes+meow%21" />
+<img src="https://files.catbox.moe/ajes3g.png" width="100%" /> 
 
-Here are some ideas to get you started:
+<details>
+<summary>
+  <b><span style="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=18&pause=1000&color=DBF0FF&center=false&vCenter=true&width=250&lines=My+faves+meow+%E2%99%A1" alt="My faves meow"</span></b>
+</summary>
+<div align="center">
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=2000&pause=500&color=DBF0FF&center=true&vCenter=true&width=300&lines=My+faves+meow+%E2%99%A1" alt="My faves meow
+</p>
+<div align="center">
+<img src="https://files.catbox.moe/uw5y3p.gif" width="150">
+<img src="https://files.catbox.moe/n8u22f.gif" width="150">
+<img src="https://files.catbox.moe/50ewrt.gif" width="150">
+<img src="https://files.catbox.moe/6hsxxw.gif" width="150">
+<img src="https://files.catbox.moe/c2rq6h.gif" width="150">
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+</div>
+<div align="center">
+</details><a 
+            href="https://pronouns.cc/@blurmania">
+<img src="https://img.shields.io/badge/P R O N O U N S-B9A4D8?style=for-the-badge&labelColor=DC5E8F&logoColor=DBF0FF" />
+</a>
+<a href="https://bullsdevil.straw.page">
+  <img src="https://img.shields.io/badge/S T R A W P A G E-E0D2F2?style=for-the-badge&labelColor=46A5A2&logoColor=100c0e" />
+<br><br>
+<div align="center">
+<br><br><br>
+<img src="https://files.catbox.moe/6guh9s.jpeg" width="30%" />
+<img src="https://files.catbox.moe/0548ki.jpeg" width="30%" />
+<img src="https://files.catbox.moe/pzy103.jpeg" width="30%" />
+  <p align="center">
+  
+</p>
+<div align="center">
+
+</a>
+<div align="center">
+<img src="https://files.catbox.moe/6rp47u.png" width="15%" />
+<img src="https://files.catbox.moe/jci20j.png" width="100%" />
+
+</div>
